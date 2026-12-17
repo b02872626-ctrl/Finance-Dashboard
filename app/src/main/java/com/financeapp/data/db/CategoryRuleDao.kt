@@ -20,8 +20,8 @@ interface CategoryRuleDao {
     /**
      * Looks up a rule by stable counterparty identifier (Telebirr phone, A/C No.).
      * Bridges name-spelling drift: a rule tagged with phone "2519****2219" matches
-     * incoming SMS whether the bank wrote the name as "Beselam Melesew" or
-     * "Beselam Melisew". Higher-priority than the name-based lookup.
+     * incoming SMS whether the bank wrote the name as "Abebe Kebede" or
+     * "Abebe Kebebe". Higher-priority than the name-based lookup.
      *
      * Ordering: highest matchCount wins when multiple rules share an identifier
      * (rare but possible if the user re-tags a merchant under a new category).

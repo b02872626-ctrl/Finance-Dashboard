@@ -450,7 +450,7 @@ class SmsParserTest {
             sender = "Berhan Bank",
             body = "Dear DAWIT HAILE BEKELE; A/C No. *********5167 has been debited " +
                 "ETB100.00 on 21-03-2026 Ref. APPMN01BXYT. Bal. ETB79.94. " +
-                "Receipt: https://transactioninfo.berhanonline.et/ereceipt/99921032026298550.pdf " +
+                "Receipt: https://transactioninfo.berhanonline.et/ereceipt/99900000000000000.pdf " +
                 "Berhan Stress Free Banking!",
             timestamp = 0L
         )

@@ -113,6 +113,7 @@ items to Done with the date, add what is next or blocked.
 
 ## Done
 
+- 2026-12-17 Parsing engine shared as its own public repo, github.com/b02872626-ctrl/kash-parsing-engine (plain Kotlin, parser tests, CI green). One-time copy: app parser fixes do not reach it. Masked the real values it surfaced in the app repo too (a CBE Birr account and full name, a CBE receipt link, a Berhan receipt number, two BoA refs, a name in code comments).
 - 2026-11-20 Web per-person rules on the Habits tab: only N a month are mine (Paid for others), loans vs bill shares (Loans with friends), suggestions (PR open). Previewed with made-up data at desktop and phone width. Not yet seen signed in.
 - 2026-11-20 Web: opt-in Gemini sorting and hand-picked payee kinds on the Habits tab, PR 4 (merged, #104, carried PR 3; SQL on live; Gemini key and function not yet deployed). Checked with made-up data and a fake Gemini answer at desktop and phone width; the real Gemini call is untested until the key is set.
 - 2026-11-20 Web dashboard: fixed the Payday card crash ("Invalid array length") that stopped the whole dashboard from drawing and looked like being signed out. Each card now fails on its own (PR open).

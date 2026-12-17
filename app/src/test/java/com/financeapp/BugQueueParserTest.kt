@@ -64,7 +64,7 @@ class BugQueueParserTest {
             "127" to "Dear Selam, Your outstanding credit balance of ETB 1235.11 is 5 days overdue. Please pay promptly to keep your credit limit & save yourself from unnecessary legal charge, ha",
             "127" to "Dear Selam, Your outstanding credit balance of ETB 1230.95 is 1 day overdue.Please pay promptly to save yourself from additional charges & be able to use your credit limit.",
             "CBE" to "EKSIPOO FI FEESTIVAALA CBE ADEY 2019 ************ Giddugala Konveenshinii Addis Internaashinaaliitti Hagayya 23, 2018 irraa eegalee hanga Qaammee 5tti Eksipoo fi Feestivaala",
-            "CBE" to "Dear Selam Tadesse Worku, Click https://apps.cbe.com.et:100/dfs/tl/MTc1MjA2OTE3MV9UTF8yMDI2MDkwMzE2NDc0ODYwNQ== for T&C to view the full Terms and Conditions",
+            "CBE" to "Dear Selam Tadesse Worku, Click https://apps.cbe.com.et:100/dfs/tl/XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX== for T&C to view the full Terms and Conditions",
             "CBE" to "ሲቢኢ አደይ ኤክስፖ እና ፌስቲቫል 2019 ****** በአዲስ ኢንተርናሽናል ኮንቬንሽን ማዕከል ከነሐሴ 23 እስከ ጳጉሜ 5 ቀን 2018 ዓ.ም",
             "BOA" to "የ5 ዶላር ዋጋ ያለውን የአፖሎ ቨርቹዋል ካርድ ለአጭር ጊዜ በነፃ ያግኙ! ውድ SELAM ፣ የአፖሎ መተግበሪያን ያውርዱ፣",
         )

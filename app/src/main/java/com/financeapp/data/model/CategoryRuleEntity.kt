@@ -29,7 +29,7 @@ data class CategoryRuleEntity(
     /**
      * Stable counterparty identifier (Telebirr phone or bank A/C No.). When
      * present, predictor matches against this BEFORE the name-based merchant
-     * key — survives "Beselam Melesew" vs "Beselam Melisew" spelling drift.
+     * key — survives "Abebe Kebede" vs "Abebe Kebebe" spelling drift.
      * Null for rules created from name-only SMS (most bank-side messages).
      */
     val identifier: String? = null
