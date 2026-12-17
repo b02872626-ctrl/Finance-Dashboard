@@ -81,7 +81,7 @@ data class TransactionEntity(
      * Stable identifier for the counterparty across name-spelling drift —
      * Telebirr phone like "2519****2219" or a bank A/C No. when the SMS
      * includes one. Persists across CBE/Telebirr transliteration variants
-     * ("Beselam Melesew" vs "Beselam Melisew") and across longer/shorter
+     * ("Abebe Kebede" vs "Abebe Kebebe") and across longer/shorter
      * name renderings. Null when the SMS doesn't expose an identifier.
      */
     val counterpartyId: String? = null,

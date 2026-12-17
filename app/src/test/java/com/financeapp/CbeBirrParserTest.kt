@@ -88,12 +88,12 @@ class CbeBirrParserTest {
 
     @Test fun `transfer — smaller amount, different recipient`() {
         val body = "Dear abebe, you have successfully transferred 200.00Br. to " +
-                "1000573888058-KALKIDAN TARIKU BERIGA on 11-05-2026 19:11:09." +
-                "Txn ID DEB81CVIRBS,FT26131H8N8F.Your CBEBirr account balance is 215.13Br."
+                "1000000000002-HANA GIRMA TESFAYE on 11-05-2026 19:11:09." +
+                "Txn ID DEB81AAAAAA,FT26131AAAAA.Your CBEBirr account balance is 215.13Br."
         val tx = SmsParserEngine.parse(sms(body))
         assertNotNull(tx)
         assertEquals(200.00, tx!!.amount, 0.001)
-        assertEquals("KALKIDAN TARIKU BERIGA", tx.counterparty)
+        assertEquals("HANA GIRMA TESFAYE", tx.counterparty)
     }
 
     // ── Skip cases (not real transactions) ────────────────────────────────

@@ -10,7 +10,7 @@ import com.financeapp.parsing.TransactionType
  * Parses Bank of Abyssinia (BOA) Credit SMS.
  * Example: "Dear YONAS, your account 1*26 was credited with ETB 4,000.00 by 
  *           A/R - P2P incoming settlement accou. Available Balance:  ETB 6,388.83. 
- *           Receipt: https://cs.bankofabyssinia.com/slip/?trx=FT25337T5RC510104..."
+ *           Receipt: https://cs.bankofabyssinia.com/slip/?trx=FT25000XXXXX00000..."
  *
  * 2023–2024 wording, same parser:
  *  "Dear ABEBE, your account 9*****24 has been credited with ETB 350.00 on
